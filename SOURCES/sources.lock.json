@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "semantic_version-2.10.0.tar.gz",
+      "gost12": "d845b8f51ea9412ef2cf993c39f297c2cd5fa962962f37c71ae103f5ca38eef0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "semantic_version-2.10.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/7d/31/f2289ce78b9b473d582568c234e104d2a342fd658cc288a7553d83bb8595/semantic_version-2.10.0.tar.gz",
+      "sha256": "bdabb6d336998cbb378d4b9db3a4b56a1e3235701dc05ea2690d9a997ed5041c",
+      "size": 52289,
+      "token": "https://files.pythonhosted.org/packages/7d/31/f2289ce78b9b473d582568c234e104d2a342fd658cc288a7553d83bb8595/semantic_version-2.10.0.tar.gz",
+      "wanted": "semantic_version-2.10.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-semantic-version",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.10.0-1",
+    "name": "python3-semantic-version",
+    "release": "1",
+    "version": "2.10.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-semantic-version.spec",
+    "gost12": "c1f8f91fa382cedcbce30509553acc5cc4dd457b9273814fa5a9873587b1f8e9",
+    "preprocessed_sha256": "075ae9f84dcb180bda66c7887b1e53c9dfa8e5f246fef8724f5fad5c32c7c79c",
+    "sha256": "154bd2dffb1e8904b01250080a8627b64618f13d64fb439419c3e4ecf27e08a4"
+  }
+}

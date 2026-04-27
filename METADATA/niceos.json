@@ -1,0 +1,108 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:rbarrois:python-semanticversion:*:*:*:*:*:*:*:*",
+      "reason": "github rbarrois/python-semanticversion"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-semantic-version:python3-semantic-version:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools",
+      "python3-wheel"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/semantic-version@2.10.0",
+    "purl_rpm": "pkg:rpm/python3-semantic-version@2.10.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "semantic-version",
+      "version": "2.10.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "65c6cf53d09d8aebbdc8b3df0a32182ca307d347407ad52146b9489693a37290",
+  "metadata_format": 2,
+  "package_dir": "python3-semantic-version",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-semantic-version.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "semantic_version-2.10.0.tar.gz",
+        "gost12": "d845b8f51ea9412ef2cf993c39f297c2cd5fa962962f37c71ae103f5ca38eef0",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "semantic_version-2.10.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/7d/31/f2289ce78b9b473d582568c234e104d2a342fd658cc288a7553d83bb8595/semantic_version-2.10.0.tar.gz",
+        "sha256": "bdabb6d336998cbb378d4b9db3a4b56a1e3235701dc05ea2690d9a997ed5041c",
+        "size": 52289,
+        "token": "https://files.pythonhosted.org/packages/7d/31/f2289ce78b9b473d582568c234e104d2a342fd658cc288a7553d83bb8595/semantic_version-2.10.0.tar.gz",
+        "wanted": "semantic_version-2.10.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.10.0-1",
+    "gost12": "c1f8f91fa382cedcbce30509553acc5cc4dd457b9273814fa5a9873587b1f8e9",
+    "license": "BSD-2-Clause",
+    "name_tag": "python3-semantic-version",
+    "preprocessed_sha256": "075ae9f84dcb180bda66c7887b1e53c9dfa8e5f246fef8724f5fad5c32c7c79c",
+    "release": "1",
+    "sha256": "154bd2dffb1e8904b01250080a8627b64618f13d64fb439419c3e4ecf27e08a4",
+    "summary": "Utility for working with semantic versions in Python 3",
+    "url": "https://github.com/rbarrois/python-semanticversion",
+    "version": "2.10.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "rbarrois/python-semanticversion"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "github.com"
+    ]
+  }
+}

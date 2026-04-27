@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rbarrois/python-semanticversion"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "python3-semantic-version",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-semantic-version"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.10.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "154bd2dffb1e8904b01250080a8627b64618f13d64fb439419c3e4ecf27e08a4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "65c6cf53d09d8aebbdc8b3df0a32182ca307d347407ad52146b9489693a37290"
+        }
+      ],
+      "purl": "pkg:rpm/python3-semantic-version@2.10.0-1",
+      "type": "library",
+      "version": "2.10.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bdabb6d336998cbb378d4b9db3a4b56a1e3235701dc05ea2690d9a997ed5041c"
+        }
+      ],
+      "name": "semantic_version-2.10.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/7d/31/f2289ce78b9b473d582568c234e104d2a342fd658cc288a7553d83bb8595/semantic_version-2.10.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "semantic_version-2.10.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "semantic-version",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-semantic-version"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-semantic-version"
+        }
+      ],
+      "purl": "pkg:pypi/semantic-version@2.10.0",
+      "type": "library",
+      "version": "2.10.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rbarrois/python-semanticversion"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "python3-semantic-version",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-semantic-version"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.10.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "154bd2dffb1e8904b01250080a8627b64618f13d64fb439419c3e4ecf27e08a4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "65c6cf53d09d8aebbdc8b3df0a32182ca307d347407ad52146b9489693a37290"
+        }
+      ],
+      "purl": "pkg:rpm/python3-semantic-version@2.10.0-1",
+      "type": "library",
+      "version": "2.10.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
